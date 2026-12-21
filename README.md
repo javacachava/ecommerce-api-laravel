@@ -1,8 +1,10 @@
-# API de E-commerce Segura con Swagger Completo
+# E-commerce API (Laravel 12) — JWT, Stripe y Swagger
 
 API REST para un e-commerce básico construida con **Laravel 12** y **PHP 8.2+**.
 Incluye autenticación con **JWT**, catálogo de productos, órdenes de compra,
 procesamiento de pagos con **Stripe** y documentación **OpenAPI / Swagger UI**.
+
+**Repos relacionados:** el cliente web es [ecommerce-store-nextjs](https://github.com/javacachava/ecommerce-store-nextjs) y el stack completo en contenedores está en [nextjs-laravel-docker](https://github.com/javacachava/nextjs-laravel-docker).
 
 ---
 
@@ -53,8 +55,8 @@ procesamiento de pagos con **Stripe** y documentación **OpenAPI / Swagger UI**.
 ## Instalación
 
 ```bash
-git clone <URL-DE-TU-REPO> ecommerce-api
-cd ecommerce-api
+git clone https://github.com/javacachava/ecommerce-api-laravel.git
+cd ecommerce-api-laravel
 
 composer install
 
